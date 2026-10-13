@@ -1,0 +1,8 @@
+In the RM20101 table if the field RMDTYPAL = 9 that will give you the Cash Reciepts. In the Field CSHRCTYP tells you:
+
+0 = Check
+1 = Cash
+2 = Credit Card
+
+The Field CHEKNMBR gives the Check # if CSHRCTYP = 0
+The Field FRTSCHID gives the CC ID if CSHRCTYP = 2
